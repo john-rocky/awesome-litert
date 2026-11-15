@@ -92,9 +92,9 @@ PICKS = [
 # and OlliteRT 0.9.7 ships 0.16.1, so the list keeps serving the commit each file was checked at instead of main.
 # Remove the whole dict when OlliteRT ships LiteRT-LM 0.19.0. A row may come off earlier once the file on main has
 # loaded and answered through OlliteRT (LiteRT-LM 0.16.1) on a phone.
-# Qwen2.5-Coder-1.5B-Instruct, OLMo-2-1B-Instruct and sarashina2.2-1b-instruct-v0.1 are pinned for another reason: on
-# 2026-11-14 and 2026-11-15 their main files moved to a new prefill/decode graph (the GPU composite form, weights
-# unchanged), which has not yet run through OlliteRT (LiteRT-LM 0.16.1).
+# Qwen2.5-Coder-1.5B-Instruct, OLMo-2-1B-Instruct, sarashina2.2-1b-instruct-v0.1 and Spark-X2.5-1.7B are pinned for
+# another reason: on 2026-11-14 and 2026-11-15 their main files moved to a new prefill/decode graph (the GPU composite
+# form, weights unchanged), which has not yet run through OlliteRT (LiteRT-LM 0.16.1).
 PINNED = {
     "granite-3.0-1b-a400m-instruct": "9571313d93a94e41693d8e9a1d35b0450bb30736",
     "granite-4.0-micro": "894dc75514012b6fd6d3970a47449381abc6a8fd",
@@ -121,6 +121,7 @@ PINNED = {
     "sarashina2.2-1b-instruct-v0.1": "8b9894ac95d879b20d75b73c3d48f4825af20735",
     "SmolVLM2-2.2B": "29065c4a7d7f129cf634cf435563d4d7c8d20426",
     "SmolVLM2-500M": "fb4a60507747543d408de0c0ccec13e5a23c9c17",
+    "Spark-X2.5-1.7B": "9fb4d202b50ac36348305e9512333d7d0e3b0db3",
     "Spark-X2.6-1.7B": "344d1a267592b1f3f51efd647cd1b21a408beacb",
     "Spark-X2.6-4B": "9d37e8e347c38f6a2511e4d0be10a92e18c235b8",
     "WeVisOne-VL-2B": "54c673c89dfc499d807ffd63b6b50cd53c72ed50",
