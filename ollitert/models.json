@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "sourceName": "john-rocky LiteRT models",
   "sourceDescription": "LiteRT-LM chat models on litert-community, converted by john-rocky and checked on LiteRT-LM 0.16.1.",
   "sourceIconUrl": "",
@@ -539,7 +539,7 @@
       "modelId": "litert-community/Ovis2.5-2B",
       "modelFile": "Ovis2.5-2B.litertlm",
       "commitHash": "ccb799150dff7a8023c1c539ac0e020df2201430",
-      "description": "A variant of [AIDC-AI/Ovis2.5-2B](https://huggingface.co/AIDC-AI/Ovis2.5-2B) ready for deployment on Android using [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM). 2,048-token context.",
+      "description": "A variant of [ATH-MaaS/Ovis2.5-2B](https://huggingface.co/ATH-MaaS/Ovis2.5-2B) ready for deployment on Android using [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM). 2,048-token context.",
       "sizeInBytes": 2148712880,
       "minDeviceMemoryInGb": 12,
       "defaultConfig": {
@@ -765,7 +765,7 @@
       "name": "Spark-X2.5-4B",
       "modelId": "litert-community/Spark-X2.5-4B",
       "modelFile": "Spark-X2.5-4B_int4.litertlm",
-      "commitHash": "52b4b833d4d3ec7b3b7f33f16d002593f0f71226",
+      "commitHash": "edb7416d147de3da04630a06e861373fddc3eba2",
       "description": "A variant of [XHToken/Spark-X2.5-4B](https://huggingface.co/XHToken/Spark-X2.5-4B) ready for deployment on Android using [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM). 4,096-token context.",
       "sizeInBytes": 2482290688,
       "minDeviceMemoryInGb": 12,
@@ -778,7 +778,14 @@
         "accelerators": "gpu,cpu"
       },
       "llmSupportThinking": true,
-      "minAppVersion": "0.9.7"
+      "minAppVersion": "0.9.7",
+      "updatableModelFiles": [
+        {
+          "fileName": "Spark-X2.5-4B_int4.litertlm",
+          "commitHash": "52b4b833d4d3ec7b3b7f33f16d002593f0f71226"
+        }
+      ],
+      "updateInfo": "The file was updated."
     },
     {
       "name": "Spark-X2.6-1.7B",
