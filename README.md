@@ -108,6 +108,7 @@ Community bindings and SDKs for LiteRT and LiteRT-LM:
 - [kursor1337/KTensorFlow](https://github.com/kursor1337/KTensorFlow) — Kotlin Multiplatform library for using LiteRT models from common code.
 - [ARM-software/compute-flow](https://github.com/ARM-software/compute-flow) — SDK for building on-device AI applications on Arm with reusable building blocks across inference runtimes.
 - [leehack/llamadart](https://github.com/leehack/llamadart) — Cross-platform on-device LLM inference for Dart & Flutter: GGUF via llama.cpp and LiteRT-LM on Android, iOS, macOS, Windows, Linux and web.
+- [google-ai-edge/flutter_litert](https://github.com/google-ai-edge/flutter_litert) — LiteRT (formerly TensorFlow Lite) Flutter plugin. Drop-in on-device ML inference with bundled native libraries for all platforms.
 
 ## Models
 
@@ -130,6 +131,7 @@ Community bindings and SDKs for LiteRT and LiteRT-LM:
 - [imertz/litert-lm-api-server](https://github.com/imertz/litert-lm-api-server) — Lightweight Node.js server exposing an OpenAI-compatible API over LiteRT-LM.
 - [angolo40/vicino-llm](https://github.com/angolo40/vicino-llm) — A local OpenAI-compatible LLM server on Android, on Gemma 4 via LiteRT-LM.
 - [CubicLM/CubicLM](https://github.com/CubicLM/CubicLM) — Cross-platform AI workspace with local GPU acceleration (GGUF, LiteRT-LM), on-device image generation, 23+ cloud APIs, local memory and an embedded OpenAI-compatible server.
+- [kouzen-neo/kzkt](https://github.com/kouzen-neo/kzkt) — Native Android manga and comic translator: on-device bubble detection, LLM translation, and offline mode via LiteRT
 
 ## Benchmarks & engineering notes
 
