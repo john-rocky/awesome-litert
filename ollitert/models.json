@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 3,
+  "contentVersion": 4,
   "sourceName": "john-rocky LiteRT models",
   "sourceDescription": "LiteRT-LM chat models on litert-community, converted by john-rocky and checked on LiteRT-LM 0.16.1.",
   "sourceIconUrl": "",
@@ -746,7 +746,7 @@
       "name": "Spark-X2.5-1.7B",
       "modelId": "litert-community/Spark-X2.5-1.7B",
       "modelFile": "Spark-X2.5-1.7B_int8.litertlm",
-      "commitHash": "9fb4d202b50ac36348305e9512333d7d0e3b0db3",
+      "commitHash": "17c94736b9ae54bb512099895ccb29e962b043e2",
       "description": "A variant of [XHToken/Spark-X2.5-1.7B](https://huggingface.co/XHToken/Spark-X2.5-1.7B) ready for deployment on Android using [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM). 4,096-token context.",
       "sizeInBytes": 1834713088,
       "minDeviceMemoryInGb": 8,
@@ -759,7 +759,14 @@
         "accelerators": "gpu,cpu"
       },
       "llmSupportThinking": true,
-      "minAppVersion": "0.9.7"
+      "minAppVersion": "0.9.7",
+      "updatableModelFiles": [
+        {
+          "fileName": "Spark-X2.5-1.7B_int8.litertlm",
+          "commitHash": "9fb4d202b50ac36348305e9512333d7d0e3b0db3"
+        }
+      ],
+      "updateInfo": "The file was updated."
     },
     {
       "name": "Spark-X2.5-4B",
@@ -791,7 +798,7 @@
       "name": "Spark-X2.6-1.7B",
       "modelId": "litert-community/Spark-X2.6-1.7B",
       "modelFile": "Spark-X2.6-1.7B_int8.litertlm",
-      "commitHash": "344d1a267592b1f3f51efd647cd1b21a408beacb",
+      "commitHash": "7f7d9711c393874aa7e6c67aabf25267783b9692",
       "description": "A variant of [XHToken/Spark-X2.6-1.7B](https://huggingface.co/XHToken/Spark-X2.6-1.7B) ready for deployment on Android using [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM). 4,096-token context.",
       "sizeInBytes": 1835670688,
       "minDeviceMemoryInGb": 8,
@@ -804,13 +811,20 @@
         "accelerators": "gpu,cpu"
       },
       "llmSupportThinking": true,
-      "minAppVersion": "0.9.7"
+      "minAppVersion": "0.9.7",
+      "updatableModelFiles": [
+        {
+          "fileName": "Spark-X2.6-1.7B_int8.litertlm",
+          "commitHash": "344d1a267592b1f3f51efd647cd1b21a408beacb"
+        }
+      ],
+      "updateInfo": "The file was updated."
     },
     {
       "name": "Spark-X2.6-4B",
       "modelId": "litert-community/Spark-X2.6-4B",
       "modelFile": "Spark-X2.6-4B_int4.litertlm",
-      "commitHash": "9d37e8e347c38f6a2511e4d0be10a92e18c235b8",
+      "commitHash": "91407e2ad6b41cf69c3c6c839edfdaa10b692f13",
       "description": "A variant of [XHToken/Spark-X2.6-4B](https://huggingface.co/XHToken/Spark-X2.6-4B) ready for deployment on Android using [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM). 4,096-token context.",
       "sizeInBytes": 2482999216,
       "minDeviceMemoryInGb": 12,
@@ -823,7 +837,14 @@
         "accelerators": "gpu,cpu"
       },
       "llmSupportThinking": true,
-      "minAppVersion": "0.9.7"
+      "minAppVersion": "0.9.7",
+      "updatableModelFiles": [
+        {
+          "fileName": "Spark-X2.6-4B_int4.litertlm",
+          "commitHash": "9d37e8e347c38f6a2511e4d0be10a92e18c235b8"
+        }
+      ],
+      "updateInfo": "The file was updated."
     },
     {
       "name": "VibeThinker-3B",

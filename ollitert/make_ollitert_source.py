@@ -92,10 +92,16 @@ PICKS = [
 # and OlliteRT 0.9.7 ships 0.16.1, so the list keeps serving the commit each file was checked at instead of main.
 # Remove the whole dict when OlliteRT ships LiteRT-LM 0.19.0. A row may come off earlier once the file on main has
 # loaded and answered through OlliteRT (LiteRT-LM 0.16.1) on a phone.
-# Qwen2.5-Coder-1.5B-Instruct, OLMo-2-1B-Instruct, sarashina2.2-1b-instruct-v0.1 and Spark-X2.5-1.7B are pinned for
-# another reason: on 2026-11-14 and 2026-11-15 their main files moved to a new prefill/decode graph (the GPU composite
-# form, weights unchanged), which has not yet run through OlliteRT (LiteRT-LM 0.16.1).
+# Qwen2.5-Coder-1.5B-Instruct, OLMo-2-1B-Instruct, sarashina2.2-1b-instruct-v0.1, Spark-X2.5-1.7B,
+# FastContext-1.0-4B-SFT, Jan-nano, Ministral-3-3B-Reasoning-2512, Nanbeige4.1-3B and Polaris-4B-Preview are pinned
+# for another reason: on 2026-11-14, 2026-11-15 and 2026-11-16 their main files moved to a new prefill/decode graph
+# (the GPU composite form, weights unchanged), which the list has not yet checked through OlliteRT (LiteRT-LM 0.16.1).
+# The Spark-X2.5-1.7B row points to a commit on its repo's web branch, and the Spark-X2.6-1.7B and Spark-X2.6-4B rows
+# point to a commit on each repo's litert-lm-0.16 branch. In each case the file at that commit is the file that was
+# checked, with a comment removed from its chat template (prompts, weights and graphs unchanged). It too loaded and
+# answered on LiteRT-LM 0.16.1 on a Mac CPU.
 PINNED = {
+    "FastContext-1.0-4B-SFT": "44742cb96d48f8983231d96aadad7aec86fca959",
     "granite-3.0-1b-a400m-instruct": "9571313d93a94e41693d8e9a1d35b0450bb30736",
     "granite-4.0-micro": "894dc75514012b6fd6d3970a47449381abc6a8fd",
     "granite-4.1-8b": "99579c31c55a6d1966e3daef1c04989954530d36",
@@ -105,31 +111,36 @@ PINNED = {
     "InternVL3_5-1B": "41b14fd8db47eea38e69b7b9b07b225993b073d2",
     "InternVL3_5-2B": "e596184e78525c12697e54890f00dd961c3d1916",
     "InternVL3_5-4B": "7949fcebc8cc9b2c76df1d9fee829d6101c9f25e",
+    "Jan-nano": "f76df90a01ef805f515b025c2aeafe6f94aee978",
     "LLaVA-OneVision-0.5B": "bf4d93272878ad7de02800c6b7e2bbe58d8c0008",
     "Mage-VL": "36e7fe01a3e18015b29b3e42dc3f6f77dc2ed126",
     "Mage-VL-Cowork": "38bf428bca33e54cd94a8fa979764ba9268df9ac",
+    "Ministral-3-3B-Reasoning-2512": "e2cc133fc9c2ce2bb673720838900b22dd664638",
     "Ministral-3-8B-Instruct-2512": "f61f6659d4e3313134e5dda51eeba8771235d4bc",
     "MNN-Pocket-0.3B": "475036b0fe8bde0211b9eaf0fad1fe1bf77a3ce9",
+    "Nanbeige4.1-3B": "7b3c5b7f16c647b6fcc1facd3806d3f430811050",
     "North-Micro-Vision-Instruct": "d812a8a7219af9351c69e610ee53eec22641328b",
     "NVIDIA-Nemotron-3.5-Bolt-E4B": "6cfb168af35bd4052fab21fe2f8ab35b656f1111",
     "NVIDIA-Nemotron-Labs-Dory1.0-4B": "42ee53aee099800d3895f4c26ad0c1c822d5d9f0",
     "OLMo-2-1B-Instruct": "630ee8fd61882d88e1bac7405ed9c38c7db78724",
     "Ovis2.5-2B": "ccb799150dff7a8023c1c539ac0e020df2201430",
     "PaddleOCR-VL-1.6": "2a58a00126eaa2159b1a4368fb56ef5ed522fd57",
+    "Polaris-4B-Preview": "888413558637ede928e1bdf29833144dfbe7d71a",
     "Qwen2-VL-2B": "be3809f1d80e2adac2ad929bf483c960ca907023",
     "Qwen2.5-Coder-1.5B-Instruct": "0cb76df9b1b1721b7ed4ef2af335bfbbe5ea8cca",
     "sarashina2.2-1b-instruct-v0.1": "8b9894ac95d879b20d75b73c3d48f4825af20735",
     "SmolVLM2-2.2B": "29065c4a7d7f129cf634cf435563d4d7c8d20426",
     "SmolVLM2-500M": "fb4a60507747543d408de0c0ccec13e5a23c9c17",
-    "Spark-X2.5-1.7B": "9fb4d202b50ac36348305e9512333d7d0e3b0db3",
-    "Spark-X2.6-1.7B": "344d1a267592b1f3f51efd647cd1b21a408beacb",
-    "Spark-X2.6-4B": "9d37e8e347c38f6a2511e4d0be10a92e18c235b8",
+    "Spark-X2.5-1.7B": "17c94736b9ae54bb512099895ccb29e962b043e2",
+    "Spark-X2.6-1.7B": "7f7d9711c393874aa7e6c67aabf25267783b9692",
+    "Spark-X2.6-4B": "91407e2ad6b41cf69c3c6c839edfdaa10b692f13",
     "WeVisOne-VL-2B": "54c673c89dfc499d807ffd63b6b50cd53c72ed50",
 }
 
 DEVICE_RUN = ("Six of them also ran through OlliteRT 0.9.7-beta.1 on a Pixel 11 Pro: SmolVLM2-500M, "
-              "sarashina2.2-0.5b-instruct-v0.1, Spark-X2.6-1.7B, PaddleOCR-VL-1.6 and DeepSeek-R1-Distill-Qwen-7B "
-              "on the GPU, MNN-Pocket-0.3B on the CPU.")
+              "sarashina2.2-0.5b-instruct-v0.1, Spark-X2.6-1.7B, PaddleOCR-VL-1.6 and DeepSeek-R1-Distill-Qwen-7B on "
+              "the GPU, MNN-Pocket-0.3B on the CPU. The Spark-X2.6-1.7B run used the file before a comment was "
+              "removed from its chat template (prompts, weights and graphs unchanged).")
 
 NOT_LISTED = """\
 ## Not listed

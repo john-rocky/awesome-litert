@@ -126,7 +126,7 @@ Community bindings and SDKs for LiteRT and LiteRT-LM:
 ## Serving
 
 - [NightMean/OlliteRT](https://github.com/NightMean/OlliteRT) — Turn an Android phone into a fully local OpenAI-compatible LLM inference server.
-- [OlliteRT model source](ollitert/) — One URL that adds 45 LiteRT-LM chat models to OlliteRT's model list. I tested each file on LiteRT-LM 0.16.1, the runtime in OlliteRT 0.9.7, and six of them in the app on a Pixel 11 Pro.
+- [OlliteRT model source](ollitert/) — One URL that adds 45 LiteRT-LM chat models to OlliteRT's model list. I tested each file on LiteRT-LM 0.16.1, the runtime in OlliteRT 0.9.7, and six of the models in the app on a Pixel 11 Pro.
 - [Cyclenerd/android-llm-server](https://github.com/Cyclenerd/android-llm-server) — Local LLM server for Android (Gemma 4, LiteRT, OpenAI API).
 - [imertz/litert-lm-api-server](https://github.com/imertz/litert-lm-api-server) — Lightweight Node.js server exposing an OpenAI-compatible API over LiteRT-LM.
 - [angolo40/vicino-llm](https://github.com/angolo40/vicino-llm) — A local OpenAI-compatible LLM server on Android, on Gemma 4 via LiteRT-LM.
