@@ -109,6 +109,7 @@ Community bindings and SDKs for LiteRT and LiteRT-LM:
 - [ARM-software/compute-flow](https://github.com/ARM-software/compute-flow) — SDK for building on-device AI applications on Arm with reusable building blocks across inference runtimes.
 - [leehack/llamadart](https://github.com/leehack/llamadart) — Cross-platform on-device LLM inference for Dart & Flutter: GGUF via llama.cpp and LiteRT-LM on Android, iOS, macOS, Windows, Linux and web.
 - [google-ai-edge/flutter_litert](https://github.com/google-ai-edge/flutter_litert) — LiteRT (formerly TensorFlow Lite) Flutter plugin. Drop-in on-device ML inference with bundled native libraries for all platforms.
+- [FacePhys/FacePhys-Release](https://github.com/FacePhys/FacePhys-Release) — FacePhys Model Released. FacePhys is an rPPG algorithm utilizing State Space Models (SSM). Built on LiteRT, it is highly optimized for on-device CPU deployment.
 
 ## Models
 
