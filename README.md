@@ -123,6 +123,7 @@ Community bindings and SDKs for LiteRT and LiteRT-LM:
 - [LiteRT-CLI](https://github.com/google-ai-edge/LiteRT-CLI) — `litert convert` / `litert quantize` for classic models from a small Python wrapper class.
 - [ai-edge-quantizer](https://github.com/google-ai-edge/ai-edge-quantizer) — Standalone quantization when you need recipe control (see [Official](#official)).
 - [edge-lint](https://github.com/john-rocky/edge-compat#edge-lint--static-delegate-pre-flight) — Predicts which ops of a `.tflite` will fall back from the GPU, with no device or runtime. It returns exit codes and JSON for CI.
+- [FlashUnlimited2019/onnx-mlir-to-tflite](https://github.com/FlashUnlimited2019/onnx-mlir-to-tflite) — A general-purpose ONNX → TFLite compiler built on MLIR, producing native TensorFlow Lite FlatBuffers.
 
 ## Serving
 
