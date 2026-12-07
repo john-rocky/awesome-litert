@@ -134,6 +134,8 @@ Community bindings and SDKs for LiteRT and LiteRT-LM:
 - [angolo40/vicino-llm](https://github.com/angolo40/vicino-llm) — A local OpenAI-compatible LLM server on Android, on Gemma 4 via LiteRT-LM.
 - [CubicLM/CubicLM](https://github.com/CubicLM/CubicLM) — Cross-platform AI workspace with local GPU acceleration (GGUF, LiteRT-LM), on-device image generation, 23+ cloud APIs, local memory and an embedded OpenAI-compatible server.
 - [kouzen-neo/kzkt](https://github.com/kouzen-neo/kzkt) — Native Android manga and comic translator: on-device bubble detection, LLM translation, and offline mode via LiteRT
+- [ShounakPatra/Solus](https://github.com/ShounakPatra/Solus) — 100% offline Android AI studio: hands-free voice, 512×512 image gen, Hexagon & MediaTek NPU, Rust RAG & free local API — zero paywalls.
+- [kouzen-neo/kazeko](https://github.com/kouzen-neo/kazeko) — Native Android manga and comic translator: on-device bubble detection, LLM translation, and offline mode via LiteRT
 
 ## Benchmarks & engineering notes
 

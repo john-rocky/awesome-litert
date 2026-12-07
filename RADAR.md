@@ -12,14 +12,14 @@ in [.github/radar-ignore.txt](.github/radar-ignore.txt).
 
 | Repo | ★ | Created | Signal | Guessed section | Description |
 |---|---|---|---|---|---|
-| [jasonmayes/VectorSearch.js](https://github.com/jasonmayes/VectorSearch.js) | 136 | 2026-03-19 | weak | Bindings & wrappers | Client side vector search using EmbeddingGemma with Web AI (LiteRT.js, TensorFlow.js, and Transformers.js) |
+| [jasonmayes/VectorSearch.js](https://github.com/jasonmayes/VectorSearch.js) | 137 | 2026-03-19 | weak | Bindings & wrappers | Client side vector search using EmbeddingGemma with Web AI (LiteRT.js, TensorFlow.js, and Transformers.js) |
 | [PINTO0309/screen-eye-tracking](https://github.com/PINTO0309/screen-eye-tracking) | 55 | 2026-06-18 | weak | Conversion & quantization | A desktop application that estimates where the user is looking on the selected display and renders a red gaze marker at the estimated hit position. |
 | [sitammeur/YoloDetect](https://github.com/sitammeur/YoloDetect) | 17 | 2024-10-11 | weak | Models | YOLO and LiteRT.js to find and recognize objects in image, video, and webcam content. |
 | [IoT-gamer/segment-anything-dinov3-onnx](https://github.com/IoT-gamer/segment-anything-dinov3-onnx) | 14 | 2025-09-05 | weak | Conversion & quantization | A set of tools and examples for converting and utilizing powerful vision models, DINOv3 and EdgeTAM (SAM2), within the ONNX ecosystem. |
 | [UCSBarchlab/pyrtlnet](https://github.com/UCSBarchlab/pyrtlnet) | 13 | 2025-06-03 | weak | Conversion & quantization | A hardware implementation of quantized neural network inference in the PyRTL hardware description language. |
-| [kamalkraj/MedGem](https://github.com/kamalkraj/MedGem) | 12 | 2026-01-25 | weak | Running models in your app | MedGEM brings Google's MedGemma and MedASR to offline Android devices for private, multimodal clinical support anywhere. |
+| [kamalkraj/MedGem](https://github.com/kamalkraj/MedGem) | 13 | 2026-01-25 | weak | Running models in your app | MedGEM brings Google's MedGemma and MedASR to offline Android devices for private, multimodal clinical support anywhere. |
 | [Madvulcan/litert-lm-server-wrapper](https://github.com/Madvulcan/litert-lm-server-wrapper) | 9 | 2026-06-02 | strong | Serving | OpenAI-compatible API server for Gemma 4 LiteRT-LM with vision, audio, and MTP |
-| [DenisovAV/litetune](https://github.com/DenisovAV/litetune) | 8 | 2026-09-04 | strong | Models | Fine-tune Gemma, Qwen, FunctionGemma and EmbeddingGemma 2, convert to LiteRT-LM .litertlm for Android, iOS and desktop. |
+| [DenisovAV/litetune](https://github.com/DenisovAV/litetune) | 8 | 2026-09-04 | strong | Models | Fine-tune small language models (Gemma, Qwen, MiniCPM, FunctionGemma, EmbeddingGemma) for on-device use: LoRA or full, convert to LiteRT-LM .litertlm or ONNX. |
 | [kouzen-neo/raikaai](https://github.com/kouzen-neo/raikaai) | 8 | 2026-09-07 | strong | Serving | Open-source Android app for on-device LLM chat (LiteRT-LM) with an OpenAI-compatible HTTP server |
 | [raalzate/processflow-architect](https://github.com/raalzate/processflow-architect) | 8 | 2026-08-21 | strong | Models | Event Storming Big Picture (DDD/BPMN/C4/UML) de escritorio, con IA local por defecto (LiteRT-LM sobre WebGPU) |
 | [ashokvarmamatta/MEDHA](https://github.com/ashokvarmamatta/MEDHA) | 7 | 2026-01-12 | strong | Bindings & wrappers | On-device AI chat for Android: Gemma 4 (E2B) through Google LiteRT LM, GPU-accelerated and fully offline. Text, vision and audio, with an optional Gemini path. |
@@ -34,8 +34,8 @@ in [.github/radar-ignore.txt](.github/radar-ignore.txt).
 | [bejoyfuuul/litert-lm-tensor-g5-npu](https://github.com/bejoyfuuul/litert-lm-tensor-g5-npu) | 4 | 2026-06-27 | strong | Bindings & wrappers | Run your own AOT-compiled LLM on the Pixel 10 Tensor G5 NPU (EdgeTPU): version-matched LiteRT-LM runtime built from source + a full map of which quantization. |
 | [cannitellinicholas-spec/PixelUnlockGPU](https://github.com/cannitellinicholas-spec/PixelUnlockGPU) | 4 | 2026-10-02 | strong | Serving | By Usual Works — OpenAI-compatible on-device LiteRT-LM server for Pixel (Tensor G5, GPU. |
 | [leonardonsantos/gemma-server](https://github.com/leonardonsantos/gemma-server) | 4 | 2026-04-22 | strong | Serving | Runs Google's Gemma4-E2B model on Android via Termux using LiteRT-LM, exposing an OpenAI-compatible HTTP API on port 8080. |
+| [Leuconoe/gguf-to-litertlm](https://github.com/Leuconoe/gguf-to-litertlm) | 3 | 2026-05-19 | strong | Models | (no description) |
 | [yangyuan/litertlm](https://github.com/yangyuan/litertlm) | 3 | 2026-06-09 | strong | Bindings & wrappers | Native LiteRT-LM bindings for Flutter across mobile, desktop, and web. |
-| [Leuconoe/gguf-to-litertlm](https://github.com/Leuconoe/gguf-to-litertlm) | 2 | 2026-05-19 | strong | Models | (no description) |
 | [laksh-ya/dia](https://github.com/laksh-ya/dia) | 2 | 2026-05-03 | strong | Models | local litertlm ai android app (gemma 4) |
 | [mbender74/de.marcbender.litertlm](https://github.com/mbender74/de.marcbender.litertlm) | 2 | 2026-05-13 | strong | Models | Titanium Mobile LiteRTLM Module for iOS and Android |
 | [mmethodz/LiteRtLm.NET](https://github.com/mmethodz/LiteRtLm.NET) | 2 | 2026-04-03 | strong | Bindings & wrappers | LiteRT-LM for .NET |
@@ -44,14 +44,13 @@ in [.github/radar-ignore.txt](.github/radar-ignore.txt).
 | [JhonaCodes/litert_dart](https://github.com/JhonaCodes/litert_dart) | 1 | 2026-07-12 | strong | Bindings & wrappers | On-device LiteRT-LM (.litertlm) LLM inference for pure Dart via dart:ffi. No Flutter. |
 | [NULL274/LocalModelGateway](https://github.com/NULL274/LocalModelGateway) | 1 | 2026-09-29 | strong | Serving | 在安卓设备上本地运行小模型，并以 OpenAI 兼容接口反代出来。Run local LLMs on Android and serve them as an OpenAI-compatible API — LiteRT-LM (.litertlm/.task) + llama.cpp (GGUF). |
 | [amirrocker/AgenticAiFunctionCalling](https://github.com/amirrocker/AgenticAiFunctionCalling) | 1 | 2026-03-11 | strong | Bindings & wrappers | A LiteRtLm agent with function calling |
+| [ans-eng/gemma_4_E2B](https://github.com/ans-eng/gemma_4_E2B) | 1 | 2026-09-10 | strong | Bindings & wrappers | gemma-4-E2B-it.litertlm. |
 | [docwiser/photolens](https://github.com/docwiser/photolens) | 1 | 2026-04-14 | strong | Running models in your app | An Open-source, fully accessible photo galary powered by on-device AI models to generate image descriptions,recognise text (OCR), ask questions. |
-| [ellonjoy/gemma_4_E2B](https://github.com/ellonjoy/gemma_4_E2B) | 1 | 2026-09-10 | strong | Bindings & wrappers | gemma-4-E2B-it.litertlm. https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/tree/main |
 | [gabriel0952/Swift-LiteRTLM](https://github.com/gabriel0952/Swift-LiteRTLM) | 1 | 2026-04-20 | strong | Bindings & wrappers | Swift wrapper for Google's LiteRT-LM — on-device LLM inference on iOS with streaming, tool calling, and multimodal support. |
 | [nqd2/safetensors-to-litertlm](https://github.com/nqd2/safetensors-to-litertlm) | 1 | 2026-04-13 | strong | Bindings & wrappers | Convert HF safetensors model to LiteRT-LM .litertlm for Edge Gallery |
 | [typedefai/litertlm-lingua](https://github.com/typedefai/litertlm-lingua) | 1 | 2026-11-09 | strong | Bindings & wrappers | (no description) |
 | [DMSOUZAMENEZES/litertlm-jvm-demo](https://github.com/DMSOUZAMENEZES/litertlm-jvm-demo) | 0 | 2026-09-01 | strong | Bindings & wrappers | Chat de terminal em Kotlin/JVM que roda um LLM local (.litertlm) na CPU com a API do LiteRT-LM, sem Bazel |
 | [DenisovAV/litertlm_dart](https://github.com/DenisovAV/litertlm_dart) | 0 | 2026-07-07 | strong | Bindings & wrappers | Pure Dart runtime for Google's LiteRT-LM: FFI bindings, engine/conversation lifecycle, streaming on-device LLM inference — no Flutter dependency |
-| [KarpelesLab/litertlm-ios](https://github.com/KarpelesLab/litertlm-ios) | 0 | 2026-04-06 | strong | Conversion & quantization | (no description) |
 | [MansfieldPlumbing/LiteRtLmSharp](https://github.com/MansfieldPlumbing/LiteRtLmSharp) | 0 | 2026-06-14 | strong | Bindings & wrappers | Minimal in-process .NET binding for Google's LiteRT-LM C API — run on-device LLMs (Gemma) from C# via P/Invoke, no subprocess/JNI/Bazel. |
 | [Saeedeeas123/core-litertlm](https://github.com/Saeedeeas123/core-litertlm) | 0 | 2026-10-10 | strong | Models | Premade module: a safe, offline LiteRT-LM (.litertlm) loader for Android. |
 | [eotw2054-org/LiteRTLMServe](https://github.com/eotw2054-org/LiteRTLMServe) | 0 | 2026-06-16 | strong | Serving | (no description) |
@@ -61,56 +60,52 @@ in [.github/radar-ignore.txt](.github/radar-ignore.txt).
 | [thedandano/LiteRTLM-Swift](https://github.com/thedandano/LiteRTLM-Swift) | 0 | 2026-05-25 | strong | Bindings & wrappers | (no description) |
 | [wannaphong/llm2litertlm](https://github.com/wannaphong/llm2litertlm) | 0 | 2026-01-20 | strong | Models | (no description) |
 | [watsoncsulahack/litertlm-android](https://github.com/watsoncsulahack/litertlm-android) | 0 | 2026-06-28 | strong | Bindings & wrappers | Android ARM64 LiteRT-LM build and runtime runner |
+| [yuxuetr/parse-litertlm](https://github.com/yuxuetr/parse-litertlm) | 0 | 2026-12-05 | strong | Models | Zero-copy pure-Rust parser, hierarchical DAG extractor, neural architecture recoverer, and quantization auditor for .litertlm (LiteRT-LM) and .tflite models. |
 
 ## Hugging Face
 
 | Model | Downloads | Likes |
 |---|---|---|
-| [ZawShiShawn/gestura-flux2-klein-4b-litert-tflite](https://huggingface.co/ZawShiShawn/gestura-flux2-klein-4b-litert-tflite) | 14031 | 2 |
-| [litert-community/MediaPipe-FaceLandmarker](https://huggingface.co/litert-community/MediaPipe-FaceLandmarker) | 6599 | 1 |
-| [litert-community/LFM3-1.7B-LiteRT](https://huggingface.co/litert-community/LFM3-1.7B-LiteRT) | 4420 | 10 |
-| [litert-community/iris-3b-Turbo-LiteRT](https://huggingface.co/litert-community/iris-3b-Turbo-LiteRT) | 4259 | 6 |
-| [olekk/gemma-4-E4B-it-abliterated-litert-lm](https://huggingface.co/olekk/gemma-4-E4B-it-abliterated-litert-lm) | 3589 | 15 |
-| [google/gemma-3n-E2B-it-litert-lm](https://huggingface.co/google/gemma-3n-E2B-it-litert-lm) | 3487 | 675 |
-| [litert-community/Idol](https://huggingface.co/litert-community/Idol) | 3443 | 12 |
-| [litert-community/MediaPipe-GestureRecognizer](https://huggingface.co/litert-community/MediaPipe-GestureRecognizer) | 3394 | 1 |
-| [frankdu/SDXL-Turbo-Mobile-INT8-LiteRT](https://huggingface.co/frankdu/SDXL-Turbo-Mobile-INT8-LiteRT) | 3181 | 1 |
-| [litert-community/MediaPipe-AudioClassifier-YAMNet](https://huggingface.co/litert-community/MediaPipe-AudioClassifier-YAMNet) | 2770 | 0 |
-| [google/gemma-3n-E4B-it-litert-lm](https://huggingface.co/google/gemma-3n-E4B-it-litert-lm) | 1583 | 619 |
-| [litert-community/LFM3-Audio-2B-LiteRT](https://huggingface.co/litert-community/LFM3-Audio-2B-LiteRT) | 1456 | 6 |
-| [litert-community/MediaPipe-LanguageDetector](https://huggingface.co/litert-community/MediaPipe-LanguageDetector) | 1123 | 0 |
-| [litert-community/MediaPipe-DecisionMaker-Laya](https://huggingface.co/litert-community/MediaPipe-DecisionMaker-Laya) | 937 | 0 |
-| [litert-community/Audio8-TTS-Realistic-0.6b](https://huggingface.co/litert-community/Audio8-TTS-Realistic-0.6b) | 859 | 3 |
-| [frankdu/SDXL-Turbo-LiteRT](https://huggingface.co/frankdu/SDXL-Turbo-LiteRT) | 750 | 1 |
-| [litert-community/MediaPipe-TextClassifier-MobileBERT](https://huggingface.co/litert-community/MediaPipe-TextClassifier-MobileBERT) | 704 | 0 |
-| [litert-community/MediaPipe-TextEmbedder-Universal-Sentence-Encoder](https://huggingface.co/litert-community/MediaPipe-TextEmbedder-Universal-Sentence-Encoder) | 698 | 0 |
-| [litert-community/MediaPipe-TextEmbedder-EmbeddingGemma-300M](https://huggingface.co/litert-community/MediaPipe-TextEmbedder-EmbeddingGemma-300M) | 569 | 0 |
-| [litert-community/MediaPipe-TextProofreader-200M](https://huggingface.co/litert-community/MediaPipe-TextProofreader-200M) | 563 | 0 |
-| [cheesefelys/LFM3-1.7B-litertlm](https://huggingface.co/cheesefelys/LFM3-1.7B-litertlm) | 557 | 2 |
-| [litert-community/MediaPipe-TextSummarizer-200M](https://huggingface.co/litert-community/MediaPipe-TextSummarizer-200M) | 504 | 0 |
-| [RoundRobin237/Gemma4-E4B-it-ultra-uncensored-heretic-GSQ-RCO-LiteRT_LM](https://huggingface.co/RoundRobin237/Gemma4-E4B-it-ultra-uncensored-heretic-GSQ-RCO-LiteRT_LM) | 463 | 5 |
-| [csabag76/gemma-4-E2B-it-abliterated-litert-lm](https://huggingface.co/csabag76/gemma-4-E2B-it-abliterated-litert-lm) | 438 | 2 |
-| [litert-community/MediaPipe-TextClassifier-AverageWord](https://huggingface.co/litert-community/MediaPipe-TextClassifier-AverageWord) | 423 | 0 |
-| [soniqo/Supertonic-3-LiteRT](https://huggingface.co/soniqo/Supertonic-3-LiteRT) | 394 | 5 |
-| [byoussef/DepthPro2-litert](https://huggingface.co/byoussef/DepthPro2-litert) | 367 | 4 |
-| [metricspace/gemma4-E4B-it-litert-64k-mtp](https://huggingface.co/metricspace/gemma4-E4B-it-litert-64k-mtp) | 263 | 1 |
-| [edp1096/Huihui-gemma-4-E2B-it-abliterated-litert-lm](https://huggingface.co/edp1096/Huihui-gemma-4-E2B-it-abliterated-litert-lm) | 219 | 4 |
-| [litert-community/Inkling-2-Mini](https://huggingface.co/litert-community/Inkling-2-Mini) | 187 | 2 |
-| [assassinshadow/LFM2.5-8B-A1B-LiteRT-LM-NPU-GPU](https://huggingface.co/assassinshadow/LFM2.5-8B-A1B-LiteRT-LM-NPU-GPU) | 153 | 2 |
-| [timmyboy26/parakeet-ultra-LiteRT-NPU](https://huggingface.co/timmyboy26/parakeet-ultra-LiteRT-NPU) | 117 | 1 |
-| [timmyboy26/aion-1.0-instruct-2.3b-litert-lm](https://huggingface.co/timmyboy26/aion-1.0-instruct-2.3b-litert-lm) | 113 | 1 |
-| [litert-community/MediaPipe-DecisionMaker-GLiNER2.5-Decide](https://huggingface.co/litert-community/MediaPipe-DecisionMaker-GLiNER2.5-Decide) | 112 | 0 |
-| [litert-community/Rumble-2-Flash-LiteRT](https://huggingface.co/litert-community/Rumble-2-Flash-LiteRT) | 73 | 1 |
-| [Anvar0312/gemma-4-e2b-abliterated-litertlm](https://huggingface.co/Anvar0312/gemma-4-e2b-abliterated-litertlm) | 0 | 1 |
-| [aoiandroid/gemma-4-E2B-it-litert-lm](https://huggingface.co/aoiandroid/gemma-4-E2B-it-litert-lm) | 0 | 1 |
-| [brine7302/gemma-4-E2B-abliterated-litert-lm](https://huggingface.co/brine7302/gemma-4-E2B-abliterated-litert-lm) | 0 | 5 |
-| [karmax123/lfm2.5-2.6b-uncensored-litert-int4](https://huggingface.co/karmax123/lfm2.5-2.6b-uncensored-litert-int4) | 0 | 1 |
-| [litert-community/Hy-MT3-1.8B](https://huggingface.co/litert-community/Hy-MT3-1.8B) | 0 | 0 |
-| [litert-community/OvisOCR3](https://huggingface.co/litert-community/OvisOCR3) | 0 | 0 |
-| [litert-community/fluid-speech-pro](https://huggingface.co/litert-community/fluid-speech-pro) | 0 | 0 |
-| [litert-community/hs-embed-1](https://huggingface.co/litert-community/hs-embed-1) | 0 | 0 |
-| [litert-community/hs-rerank-1](https://huggingface.co/litert-community/hs-rerank-1) | 0 | 0 |
+| [litert-community/Qwen4-35B-A3B](https://huggingface.co/litert-community/Qwen4-35B-A3B) | 12320 | 30 |
+| [litert-community/LFM3-1.7B-LiteRT](https://huggingface.co/litert-community/LFM3-1.7B-LiteRT) | 4247 | 11 |
+| [timmyboy26/SANA-Video-LiteRT-NPU](https://huggingface.co/timmyboy26/SANA-Video-LiteRT-NPU) | 3924 | 2 |
+| [litert-community/Idol](https://huggingface.co/litert-community/Idol) | 3905 | 12 |
+| [litert-community/medgemma-2-e4b-it-litert-lm](https://huggingface.co/litert-community/medgemma-2-e4b-it-litert-lm) | 3526 | 128 |
+| [litert-community/MediaPipe-PoseLandmarker-Heavy](https://huggingface.co/litert-community/MediaPipe-PoseLandmarker-Heavy) | 2795 | 2 |
+| [google/gemma-3n-E4B-it-litert-lm](https://huggingface.co/google/gemma-3n-E4B-it-litert-lm) | 2604 | 628 |
+| [google/gemma-3n-E2B-it-litert-lm](https://huggingface.co/google/gemma-3n-E2B-it-litert-lm) | 2089 | 684 |
+| [litert-community/LFM3-VL-2B-LiteRT](https://huggingface.co/litert-community/LFM3-VL-2B-LiteRT) | 1660 | 6 |
+| [litert-community/Qwen3.5-4B-3D-Coder](https://huggingface.co/litert-community/Qwen3.5-4B-3D-Coder) | 1378 | 14 |
+| [litert-community/Qwen3-Coder-30B-A3B-Instruct](https://huggingface.co/litert-community/Qwen3-Coder-30B-A3B-Instruct) | 890 | 1 |
+| [litert-community/Audio8-TTS-Realistic-0.6b](https://huggingface.co/litert-community/Audio8-TTS-Realistic-0.6b) | 646 | 4 |
+| [byoussef/DepthPro2-litert](https://huggingface.co/byoussef/DepthPro2-litert) | 592 | 4 |
+| [litert-community/NVIDIA-Nemotron-Parse-2.0](https://huggingface.co/litert-community/NVIDIA-Nemotron-Parse-2.0) | 385 | 0 |
+| [litert-community/fluid-speech-pro](https://huggingface.co/litert-community/fluid-speech-pro) | 325 | 0 |
+| [litert-community/Hy-MT3-1.8B](https://huggingface.co/litert-community/Hy-MT3-1.8B) | 309 | 2 |
+| [Reza2kn/Bina-0.4-Microscopy-LiteRT](https://huggingface.co/Reza2kn/Bina-0.4-Microscopy-LiteRT) | 264 | 1 |
+| [litert-community/hs-embed-1](https://huggingface.co/litert-community/hs-embed-1) | 261 | 0 |
+| [litert-community/Inkling-2-Mini](https://huggingface.co/litert-community/Inkling-2-Mini) | 240 | 2 |
+| [litert-community/hs-rerank-1](https://huggingface.co/litert-community/hs-rerank-1) | 184 | 1 |
+| [openbmb/MiniCPM5-15B-A2.5B-LiteRT](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-LiteRT) | 135 | 10 |
+| [litert-community/Rumble-2-Flash-LiteRT](https://huggingface.co/litert-community/Rumble-2-Flash-LiteRT) | 105 | 1 |
+| [litert-community/tiny-voca](https://huggingface.co/litert-community/tiny-voca) | 72 | 0 |
+| [litert-community/ZONOS3-Mini](https://huggingface.co/litert-community/ZONOS3-Mini) | 71 | 1 |
+| [litert-community/OvisOCR3](https://huggingface.co/litert-community/OvisOCR3) | 66 | 0 |
+| [litert-community/NVIDIA-NemotronLabs-RE-USE-laughter-LiteRT](https://huggingface.co/litert-community/NVIDIA-NemotronLabs-RE-USE-laughter-LiteRT) | 60 | 2 |
+| [HomiG/gemma-4-E2B-it-litert-lm-fp16-rope512](https://huggingface.co/HomiG/gemma-4-E2B-it-litert-lm-fp16-rope512) | 58 | 1 |
+| [litert-community/voice-isolator](https://huggingface.co/litert-community/voice-isolator) | 55 | 1 |
+| [litert-community/CCORE-Web-Coder-4B](https://huggingface.co/litert-community/CCORE-Web-Coder-4B) | 41 | 0 |
+| [soniqo/Gemma-4-E2B-LiteRT-LM](https://huggingface.co/soniqo/Gemma-4-E2B-LiteRT-LM) | 26 | 3 |
+| [litert-community/Mistral-Multimodal-Embed-1B](https://huggingface.co/litert-community/Mistral-Multimodal-Embed-1B) | 23 | 0 |
+| [adriandj3/Liquid-Fusion-VL-2B-LiteRT](https://huggingface.co/adriandj3/Liquid-Fusion-VL-2B-LiteRT) | 21 | 2 |
+| [litert-community/t0-gamma](https://huggingface.co/litert-community/t0-gamma) | 17 | 0 |
+| [abdullahjamil42/gemma-4-E2B-it-qat-q4_0-litert-lm](https://huggingface.co/abdullahjamil42/gemma-4-E2B-it-qat-q4_0-litert-lm) | 12 | 1 |
+| [litert-community/MiniTranslator-2B](https://huggingface.co/litert-community/MiniTranslator-2B) | 11 | 0 |
+| [litert-community/EdgeCoder-Multilingual-61M](https://huggingface.co/litert-community/EdgeCoder-Multilingual-61M) | 9 | 0 |
+| [litert-community/olmicro-275m-base](https://huggingface.co/litert-community/olmicro-275m-base) | 9 | 0 |
+| [google/gemma-3n-E2B-it-litert-preview](https://huggingface.co/google/gemma-3n-E2B-it-litert-preview) | 0 | 625 |
+| [kaividlabs/LFM2.5-2.6B-litertlm](https://huggingface.co/kaividlabs/LFM2.5-2.6B-litertlm) | 0 | 2 |
+| [kaividlabs/Qwen3.5-4B-litertlm](https://huggingface.co/kaividlabs/Qwen3.5-4B-litertlm) | 0 | 2 |
 | [litert-community/inkling-2-mini-litert](https://huggingface.co/litert-community/inkling-2-mini-litert) | 0 | 0 |
-| [litert-community/tiny-voca](https://huggingface.co/litert-community/tiny-voca) | 0 | 0 |
-| [litert-community/voice-isolator](https://huggingface.co/litert-community/voice-isolator) | 0 | 0 |
-| [timmyboy26/SANA-Video-LiteRT-NPU](https://huggingface.co/timmyboy26/SANA-Video-LiteRT-NPU) | 0 | 1 |
+| [lotapa/gemma3-1b-it-int4.litertlm](https://huggingface.co/lotapa/gemma3-1b-it-int4.litertlm) | 0 | 6 |
+| [stevel7/ondevice_gemma_litertlm](https://huggingface.co/stevel7/ondevice_gemma_litertlm) | 0 | 1 |
