@@ -117,6 +117,7 @@ Community bindings and SDKs for LiteRT and LiteRT-LM:
 - [Hugging Face: litert-community](https://huggingface.co/litert-community) — 200+ ready-to-run models: LLMs and VLMs as `.litertlm`, classic vision/audio as `.tflite`, many with per-SoC NPU-compiled variants.
 - [john-rocky/LiteRT-Models](https://github.com/john-rocky/LiteRT-Models) — Community conversions (TTS, ASR, vision, video) with GPU-acceleration notes and verification records against the source models.
 - [KegangWangCCNU/FacePhys-Release](https://github.com/KegangWangCCNU/FacePhys-Release) — rPPG (camera heart-rate) state-space model built on LiteRT.
+- [DenisovAV/litetune](https://github.com/DenisovAV/litetune) — Fine-tune a small model on your own data and get a file that runs on the device: a phone, a laptop, a board or a robot.
 
 ## Conversion & quantization
 
