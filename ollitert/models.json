@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 4,
+  "contentVersion": 5,
   "sourceName": "john-rocky LiteRT models",
   "sourceDescription": "LiteRT-LM chat models on litert-community, converted by john-rocky and checked on LiteRT-LM 0.16.1.",
   "sourceIconUrl": "",
@@ -845,24 +845,6 @@
         }
       ],
       "updateInfo": "The file was updated."
-    },
-    {
-      "name": "VibeThinker-3B",
-      "modelId": "litert-community/VibeThinker-3B",
-      "modelFile": "model.litertlm",
-      "commitHash": "1fa937cc4c4112e3de73cb12d639988e188cfe60",
-      "description": "A variant of [WeiboAI/VibeThinker-3B](https://huggingface.co/WeiboAI/VibeThinker-3B) ready for deployment on Android using [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM). 4,096-token context.",
-      "sizeInBytes": 2059255808,
-      "minDeviceMemoryInGb": 8,
-      "defaultConfig": {
-        "topK": 40,
-        "topP": 0.95,
-        "temperature": 0.7,
-        "maxContextLength": 4096,
-        "maxTokens": 4096,
-        "accelerators": "gpu,cpu"
-      },
-      "minAppVersion": "0.9.7"
     },
     {
       "name": "WeVisOne-VL-2B",

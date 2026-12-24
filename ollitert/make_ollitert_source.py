@@ -83,7 +83,6 @@ PICKS = [
     ("Spark-X2.5-4B", "Spark-X2.5-4B_int4.litertlm", 4096, {"thinking": True}),
     ("Spark-X2.6-1.7B", "Spark-X2.6-1.7B_int8.litertlm", 4096, {"thinking": True}),
     ("Spark-X2.6-4B", "Spark-X2.6-4B_int4.litertlm", 4096, {"thinking": True}),
-    ("VibeThinker-3B", "model.litertlm", 4096, {}),
     ("WeVisOne-VL-2B", "WeVisOne-VL-2B_int8.litertlm", 2048, {"image": True}),
 ]
 

@@ -1,6 +1,6 @@
 # OlliteRT model source
 
-45 LiteRT-LM chat models from [litert-community](https://huggingface.co/litert-community) for [OlliteRT](https://github.com/NightMean/OlliteRT), an Android app that serves a model on the phone over an OpenAI-compatible API.
+44 LiteRT-LM chat models from [litert-community](https://huggingface.co/litert-community) for [OlliteRT](https://github.com/NightMean/OlliteRT), an Android app that serves a model on the phone over an OpenAI-compatible API.
 
 1. In OlliteRT, open Settings → Model Sources → + → From model list URL (.json).
 2. Paste `https://raw.githubusercontent.com/john-rocky/awesome-litert/main/ollitert/models.json`.
@@ -53,7 +53,6 @@ Every file below loaded and answered on LiteRT-LM 0.16.1, the runtime in OlliteR
 | [Spark-X2.5-4B](https://huggingface.co/litert-community/Spark-X2.5-4B) | 2.48 GB | Text | 4,096 | GPU, CPU | 12 GB | apache-2.0 |
 | [Spark-X2.6-1.7B](https://huggingface.co/litert-community/Spark-X2.6-1.7B) | 1.84 GB | Text | 4,096 | GPU, CPU | 8 GB | apache-2.0 |
 | [Spark-X2.6-4B](https://huggingface.co/litert-community/Spark-X2.6-4B) | 2.48 GB | Text | 4,096 | GPU, CPU | 12 GB | apache-2.0 |
-| [VibeThinker-3B](https://huggingface.co/litert-community/VibeThinker-3B) | 2.06 GB | Text | 4,096 | GPU, CPU | 8 GB | mit |
 | [WeVisOne-VL-2B](https://huggingface.co/litert-community/WeVisOne-VL-2B) | 2.91 GB | Text, image | 2,048 | GPU, CPU | 12 GB | apache-2.0 |
 
 Some models think before they answer. OlliteRT returns that text inside `content` as `<think>…</think>`. It stops a request after 120 seconds by default; for a large model or long thinking, raise Chat completions timeout under Settings → Advanced Settings.
